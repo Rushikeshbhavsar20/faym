@@ -1,0 +1,58 @@
+Starting a Gradle Daemon, 1 busy and 1 incompatible and 2 stopped Daemons could not be reused, use --status for details
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\rushi\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: A7:F1:3D:26:4E:5C:38:86:9C:7D:1A:91:2C:87:B8:D4
+SHA1: 60:CB:6B:52:F4:76:A7:F2:E2:F8:71:D9:E8:67:3B:7A:31:C2:F4:07
+SHA-256: 26:FF:FB:84:AD:CA:99:82:79:01:88:A1:4B:79:91:ED:E3:E2:25:E0:32:48:FC:54:47:E5:6F:C5:51:4A:91:80
+Valid until: Saturday, 20 February, 2055
+----------
+Variant: release
+Config: debug
+Store: C:\Users\rushi\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: A7:F1:3D:26:4E:5C:38:86:9C:7D:1A:91:2C:87:B8:D4
+SHA1: 60:CB:6B:52:F4:76:A7:F2:E2:F8:71:D9:E8:67:3B:7A:31:C2:F4:07
+SHA-256: 26:FF:FB:84:AD:CA:99:82:79:01:88:A1:4B:79:91:ED:E3:E2:25:E0:32:48:FC:54:47:E5:6F:C5:51:4A:91:80
+Valid until: Saturday, 20 February, 2055
+----------
+Variant: profile
+Config: debug
+Store: C:\Users\rushi\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: A7:F1:3D:26:4E:5C:38:86:9C:7D:1A:91:2C:87:B8:D4
+SHA1: 60:CB:6B:52:F4:76:A7:F2:E2:F8:71:D9:E8:67:3B:7A:31:C2:F4:07
+SHA-256: 26:FF:FB:84:AD:CA:99:82:79:01:88:A1:4B:79:91:ED:E3:E2:25:E0:32:48:FC:54:47:E5:6F:C5:51:4A:91:80
+Valid until: Saturday, 20 February, 2055
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\rushi\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: A7:F1:3D:26:4E:5C:38:86:9C:7D:1A:91:2C:87:B8:D4
+SHA1: 60:CB:6B:52:F4:76:A7:F2:E2:F8:71:D9:E8:67:3B:7A:31:C2:F4:07
+SHA-256: 26:FF:FB:84:AD:CA:99:82:79:01:88:A1:4B:79:91:ED:E3:E2:25:E0:32:48:FC:54:47:E5:6F:C5:51:4A:91:80
+Valid until: Saturday, 20 February, 2055
+----------
+
+[Incubating] Problems report is available at: file:///C:/Users/rushi/OneDrive/Desktop/Faym/faym/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 23s
+5 actionable tasks: 1 executed, 4 up-to-date
